@@ -14,22 +14,6 @@ Analyze student marks and attendance from a CSV dataset and create simple visual
 - CSV
 - GitHub
 
-## Structure
-
-```text
-Student-Performance-Data-Analysis/
-├── data/
-│   └── students.csv
-├── src/
-│   └── analysis.py
-├── outputs/
-├── images/
-├── README.md
-├── requirements.txt
-├── LICENSE
-└── .gitignore
-```
-
 ## Dataset
 
 `students.csv` contains:
@@ -68,24 +52,6 @@ python src/analysis.py
 
 The results and charts will appear in `outputs/`.
 
-## Learning flow
-
-```text
-CSV Dataset
-    ↓
-Pandas
-    ↓
-Read Data
-    ↓
-Calculate Results
-    ↓
-Analyze Patterns
-    ↓
-Create Charts
-    ↓
-Upload to GitHub
-```
-
 ## Future improvements
 
 - Add grades
@@ -98,4 +64,4 @@ Upload to GitHub
 
 ## License
 
-MIT License.
+This project is free for learning and educational purposes.
